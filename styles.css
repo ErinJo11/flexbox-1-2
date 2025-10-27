@@ -1,0 +1,44 @@
+.header{
+    background-color: navajowhite;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+   
+}
+
+.sidebar{
+    background-color: yellow;
+    display: flex;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+   
+}
+
+.div{
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 10px;
+
+}
+
+
+.main{
+    background-color: orange;
+    display: block;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+   
+    
+}
+
+.footer{
+    background-color: pink;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+   
+}
